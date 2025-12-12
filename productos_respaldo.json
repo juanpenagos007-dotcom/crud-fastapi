@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "nombre": "Motorola g54",
+        "costo": 600.0,
+        "categoria": "tecnologias",
+        "stock": 3,
+        "peso": 1.3,
+        "precio_venta": 540.0
+    },
+    {
+        "id": 6,
+        "nombre": "calculadora",
+        "costo": 100.0,
+        "categoria": "utiles",
+        "stock": 2,
+        "peso": 1.0,
+        "precio_venta": 50.0
+    },
+    {
+        "id": 7,
+        "nombre": "Lenovo",
+        "costo": 100.0,
+        "categoria": "Tecnologias",
+        "stock": 2,
+        "peso": 1.0,
+        "precio_venta": 50.0
+    }
+]
